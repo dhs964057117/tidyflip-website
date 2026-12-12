@@ -9,23 +9,7 @@ Official landing page, Privacy Policy, and Terms of Use for **TidyFlip：Memorie
 
 ## Cloudflare Deployment
 
-Static assets root directory is `.` (no build step required):
+Static assets live under `./public` (zero build step required):
 - **Cloudflare Pages Build command**: *(empty)*
-- **Build output directory**: `/` or `.`
-- Or deploy directly with Workers Static Assets via `wrangler.jsonc`:
-  ```jsonc
-  {
-    "name": "tidyflip-site",
-    "compatibility_date": "2026-04-01",
-    "assets": {
-      "directory": ".",
-      "html_handling": "auto-trailing-slash"
-    },
-    "routes": [
-      {
-        "pattern": "tidyflip.suanss.com",
-        "custom_domain": true
-      }
-    ]
-  }
-  ```
+- **Build output directory**: `public`
+- **Workers Builds / Wrangler command**: `npx wrangler deploy` (configured via `wrangler.jsonc`)
