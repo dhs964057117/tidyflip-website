@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TidyFlip：Memories &amp; clean — 3D Yearly FlipBooks &amp; Private Photo Cleanup</title>
+  <meta name="description" content="Turn yearly photos into tactile 3D FlipBooks and effortlessly swipe-clean clutter offline. Available for Android." />
+  <link rel="icon" type="image/png" href="assets/icon_512.png" />
+  <meta property="og:title" content="TidyFlip：Memories & clean" />
+  <meta property="og:description" content="3D Yearly FlipBooks, Date-Aware Swipe Cleanup & Video YearBooks — 100% On-Device Privacy." />
+  <meta property="og:image" content="https://tidyflip.suanss.com/assets/feature_graphic.png" />
+  <style>
+    :root {
+      --cream: #FAF7F2;
+      --paper: #FFFFFF;
+      --obsidian: #0E0E14;
+      --obsidian-soft: #191922;
+      --ink: #16161B;
+      --muted: #5F5F6A;
+      --mint: #38C985;
+      --coral: #F2795A;
+      --gold: #E6B946;
+      --border: rgba(22, 22, 27, 0.09);
+      --radius: 24px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Segoe UI", Roboto, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    header {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(18px);
+      background: rgba(250, 247, 242, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 70px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 19px; letter-spacing: -0.02em; }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; box-shadow: 0 6px 14px rgba(0,0,0,0.14); }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); }
+    .lang-btn {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--paper); color: var(--ink); font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+
+    /* Hero */
+    .hero { padding: 72px 0 56px; text-align: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 14px; border-radius: 999px;
+      background: rgba(56, 201, 133, 0.14); color: #19784B;
+      font-size: 13px; font-weight: 600; margin-bottom: 22px;
+    }
+    h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.08; letter-spacing: -0.03em; font-weight: 800;
+      max-width: 820px; margin: 0 auto 20px;
+    }
+    .hero p {
+      font-size: clamp(16px, 2vw, 19px); color: var(--muted);
+      max-width: 640px; margin: 0 auto 32px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 48px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 15px 28px; border-radius: 999px;
+      background: var(--obsidian); color: #FFF; font-weight: 600; font-size: 15px;
+      box-shadow: 0 14px 30px rgba(14, 14, 20, 0.22);
+      transition: transform .18s ease;
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 15px 24px; border-radius: 999px;
+      background: var(--paper); color: var(--ink); border: 1px solid var(--border);
+      font-weight: 600; font-size: 15px;
+    }
+
+    .hero-showcase {
+      border-radius: 30px; overflow: hidden;
+      box-shadow: 0 28px 70px rgba(14, 14, 20, 0.16);
+      border: 1px solid rgba(255,255,255,0.6);
+      max-width: 980px; margin: 0 auto;
+    }
+    .hero-showcase img { width: 100%; display: block; object-fit: cover; }
+
+    /* Features */
+    .section { padding: 72px 0; }
+    .section-dark { background: var(--obsidian); color: #FFF; border-radius: 36px; margin: 24px auto; padding: 68px 40px; }
+    .section-title { font-size: clamp(26px, 3.5vw, 38px); font-weight: 750; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .section-sub { color: var(--muted); font-size: 16px; max-width: 560px; margin-bottom: 40px; }
+    .section-dark .section-sub { color: rgba(255,255,255,0.68); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 28px; box-shadow: 0 10px 26px rgba(0,0,0,0.03);
+    }
+    .section-dark .card {
+      background: var(--obsidian-soft); border-color: rgba(255,255,255,0.09);
+    }
+    .badge-dot { width: 12px; height: 12px; border-radius: 4px; display: inline-block; margin-bottom: 14px; }
+    .card h3 { font-size: 19px; font-weight: 700; margin-bottom: 10px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .section-dark .card p { color: rgba(255,255,255,0.70); }
+
+    /* Privacy Banner */
+    .privacy-box {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px;
+      background: var(--paper); border: 1px solid var(--border); border-radius: 28px; padding: 36px;
+    }
+    .privacy-box h2 { font-size: 26px; margin-bottom: 8px; }
+    .privacy-box p { color: var(--muted); max-width: 560px; font-size: 15px; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 40px 0 56px;
+      font-size: 13px; color: var(--muted);
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: var(--ink); text-decoration: underline; }
+
+    [data-lang="zh"] .en { display: none; }
+    [data-lang="en"] .zh { display: none; }
+    @media (max-width: 640px) {
+      .nav-links a.hide-sm { display: none; }
+      .section-dark { padding: 44px 22px; border-radius: 24px; }
+    }
+  </style>
+</head>
+<body data-lang="en">
+  <header>
+    <div class="container nav">
+      <a class="brand" href="/">
+        <img src="assets/icon_512.png" alt="TidyFlip App Icon" />
+        <span>TidyFlip</span>
+      </a>
+      <nav class="nav-links">
+        <a class="hide-sm" href="#features"><span class="en">Features</span><span class="zh">核心功能</span></a>
+        <a href="privacy.html"><span class="en">Privacy</span><span class="zh">隐私政策</span></a>
+        <a href="terms.html"><span class="en">Terms</span><span class="zh">用户协议</span></a>
+        <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="pill">
+        <span>✦</span>
+        <span class="en">TidyFlip：Memories &amp; clean · 100% On-Device</span>
+        <span class="zh">TidyFlip：Memories &amp; clean · 100% 本地私密处理</span>
+      </div>
+      <h1>
+        <span class="en">Every Year a FlipBook.<br />Every Swipe Lightens Your Roll.</span>
+        <span class="zh">把每一年变成 3D 翻页书<br />轻轻右滑，留住珍贵回忆</span>
+      </h1>
+      <p>
+        <span class="en">Spin through yearly memory books with realistic paper-curl physics, import missed photos straight into calendar dates, and swipe-clean bursts with zero cloud uploads.</span>
+        <span class="zh">将零散照片凝结成细腻拟真的年度立体翻页回忆书。点击空白日历随心补录照片，点击有图日期高效右滑清理废片，全流程零上传。</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.dhs.tidyflip.app" target="_blank" rel="noopener">
+          <span class="en">Get it on Google Play</span>
+          <span class="zh">前往 Google Play 下载</span>
+        </a>
+        <a class="btn-secondary" href="mailto:suanss@suport.com?subject=TidyFlip%20Feedback">
+          <span class="en">Contact Support</span>
+          <span class="zh">联系支持团队</span>
+        </a>
+      </div>
+      <div class="hero-showcase">
+        <img src="assets/feature_graphic.png" alt="TidyFlip：Memories & clean Feature Banner" />
+      </div>
+    </section>
+
+    <section id="features" class="container section-dark">
+      <h2 class="section-title">
+        <span class="en">Crafted for Memory &amp; Clarity</span>
+        <span class="zh">兼顾回忆温度与极简整理秩序</span>
+      </h2>
+      <p class="section-sub">
+        <span class="en">Built with tactile page physics, date-aware cleanup workflows, and native Android storage safety.</span>
+        <span class="zh">结合真实纸张翻页手感、按日追溯清理流程与系统级回收站安全保护。</span>
+      </p>
+      <div class="grid">
+        <article class="card">
+          <span class="badge-dot" style="background: var(--gold);"></span>
+          <h3><span class="en">3D Yearly FlipBooks</span><span class="zh">3D 年度滚轮翻页书</span></h3>
+          <p>
+            <span class="en">Spin chronologically through custom Theme Books &amp; YearBooks with smooth layered page turns, page-flip haptics, and realistic paper soundscapes.</span>
+            <span class="zh">丝滑滚动浏览每一年与自定义主题画册，分层真纸翻页配合震动触感与拟真翻页音效，沉浸重温年度高光。</span>
+          </p>
+        </article>
+        <article class="card">
+          <span class="badge-dot" style="background: var(--mint);"></span>
+          <h3><span class="en">Tap Dates to Clean or Import</span><span class="zh">日历点击 · 有图清理 / 空白导入</span></h3>
+          <p>
+            <span class="en">Tap any populated day in the 12-month grid to enter Cleanup for that exact day; tap an empty day to pick and import photos right into the date.</span>
+            <span class="zh">翻开翻页书日历，点击有照片日期即刻清理当日拍摄；点击空白日期即可从相册导入照片填充专属回忆页。</span>
+          </p>
+        </article>
+        <article class="card">
+          <span class="badge-dot" style="background: var(--coral);"></span>
+          <h3><span class="en">Swipe Cleanup &amp; Video Preview</span><span class="zh">右滑极速清理 · 视频即时预览</span></h3>
+          <p>
+            <span class="en">Swipe right to queue clutter into Recently Deleted, shake to undo, preview videos inline, and confirm deletions via Android's native system trash.</span>
+            <span class="zh">右滑移入回收站、上滑收藏，卡片直接支持视频预览，支持摇一摇撤销，最终由系统安全回收站确认删除。</span>
+          </p>
+        </article>
+        <article class="card">
+          <span class="badge-dot" style="background: #7C9CFF;"></span>
+          <h3><span class="en">YearBook Video &amp; Widgets</span><span class="zh">手帐视频模版 &amp; 桌面小组件</span></h3>
+          <p>
+            <span class="en">Export animated FlipBook recaps to MP4, pin On This Day &amp; YearBook widgets to your home screen, and set gentle evening reminders.</span>
+            <span class="zh">一键导出多风格动态回忆视频，支持「那年今日」与翻页书桌面小组件及夜间整理贴心提醒。</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="privacy-box">
+        <div>
+          <h2><span class="en">Zero Uploads. Forever Private.</span><span class="zh">您的照片，只留在您的手中</span></h2>
+          <p>
+            <span class="en">TidyFlip scans, groups, previews, and exports strictly on your phone. Your media, timestamps, and EXIF location metadata never leave your device.</span>
+            <span class="zh">所有照片扫描、分年归纳、视频生成和相似片清理均 100% 在手机本地完成，从不上传或分析您的私人影像。</span>
+          </p>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn-secondary" href="privacy.html"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+          <a class="btn-secondary" href="terms.html"><span class="en">Terms of Use</span><span class="zh">用户协议</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 TidyFlip (`com.dhs.tidyflip.app`) · Support: <a href="mailto:suanss@suport.com">suanss@suport.com</a></div>
+      <div class="footer-links">
+        <a href="privacy.html"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+        <a href="terms.html"><span class="en">Terms of Use</span><span class="zh">用户协议</span></a>
+        <a href="mailto:suanss@suport.com">suanss@suport.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const body = document.body;
+      const saved = localStorage.getItem('tidyflip_lang');
+      const sysZh = (navigator.language || '').toLowerCase().startsWith('zh');
+      body.setAttribute('data-lang', saved || (sysZh ? 'zh' : 'en'));
+      document.getElementById('langToggle').addEventListener('click', function () {
+        const next = body.getAttribute('data-lang') === 'zh' ? 'en' : 'zh';
+        body.setAttribute('data-lang', next);
+        localStorage.setItem('tidyflip_lang', next);
+      });
+    })();
+  </script>
+</body>
+</html>
