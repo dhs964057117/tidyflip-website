@@ -39,25 +39,26 @@
 
     <div class="en">
       <h1>Privacy Policy</h1>
-      <div class="meta">Effective Date: April 2026 · Package ID: <code>com.dhs.tidyflip.app</code></div>
+      <div class="meta">Effective Date: April 2026 (Updated December 2026) · Package ID: <code>com.dhs.tidyflip.app</code></div>
 
       <p>TidyFlip ("we", "our", or "us") is built around a strict privacy principle: <strong>your personal photos and videos belong exclusively to you and stay on your device</strong>.</p>
 
       <h2>1. On-Device Media Processing (Zero Uploads)</h2>
       <p>All features—including organizing photos into yearly FlipBooks, importing photos into calendar dates, swipe-to-clean sorting, video previewing, and MP4 recap video rendering—run 100% locally on your Android device. We never upload, mirror, transmit, or share your photos, videos, faces, or EXIF location metadata to any external server or third party.</p>
 
-      <h2>2. Permissions We Request</h2>
+      <h2>2. Permissions &amp; Data We Collect</h2>
       <ul>
-        <li><strong>Media Access (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>)</strong>: Used solely to display your on-device library in FlipBooks and let you review items during cleanup. Any file deletion runs strictly through Android's native system confirmation sheet (<code>MediaStore.createTrashRequest</code>).</li>
-        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional)</strong>: Used only if you enable daily evening cleanup reminders; scheduled locally with <code>AlarmManager</code> without tracking device tokens.</li>
-        <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>)</strong> &amp; <strong>Network Access (<code>INTERNET</code>)</strong>: Used exclusively to process Pro upgrades/restores through Google Play Store and load these legal/support web pages.</li>
+        <li><strong>Media Access (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>)</strong>: Used solely to display your on-device library in FlipBooks and let you review items during cleanup. Any file deletion runs strictly through Android's native system confirmation sheet (<code>MediaStore.createTrashRequest</code>). Media files are processed strictly on-device and never collected.</li>
+        <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>)</strong>: TidyFlip declares ad support for non-Pro users. When ad modules are active, TidyFlip and its authorized advertising partners (such as Google AdMob) may collect or process your resettable <strong>Android Advertising ID (Device or other IDs)</strong>, basic IP-derived approximate region, and ad-interaction diagnostics solely for ad delivery, frequency capping, attribution, and fraud prevention. Your photos, videos, and FlipBook contents are <strong>never</strong> accessed by or shared with advertisers. You may reset or opt out of personalized advertising anytime in Android <strong>Settings → Privacy → Ads</strong>.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional)</strong>: Used only if you enable daily evening cleanup reminders; scheduled locally with <code>AlarmManager</code> without tracking device push tokens.</li>
+        <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>)</strong> &amp; <strong>Network Access (<code>INTERNET</code>)</strong>: Used exclusively to process Pro upgrades/restores through Google Play Store, load these legal/support web pages, and serve ads when enabled.</li>
       </ul>
 
       <h2>3. Local Storage &amp; Settings</h2>
       <p>Your preferences (theme color, font choice, cover selections, imported day photos copied into app-private storage, cleaned-month history, and rating prompt cooldown state) are stored privately on your device inside Android <code>SharedPreferences</code> and app-private files. Uninstalling TidyFlip removes all app-private data.</p>
 
       <h2>4. In-App Purchases</h2>
-      <p>Optional Pro subscriptions (<code>tidyflip_pro</code>) and lifetime unlocks (<code>tidyflip_lifetime</code>) are processed securely by Google Play. We never receive or store your payment card numbers or billing address.</p>
+      <p>Optional Pro subscriptions (<code>tidyflip_pro</code>) and one-time lifetime unlocks (<code>tidyflip_lifetime</code>, <code>tidyflip_lifetime_discount</code>) are processed securely by Google Play. We never receive or store your payment card numbers or billing address.</p>
 
       <h2>5. Feedback &amp; Support Emails</h2>
       <p>If you choose to email feedback or support questions to <a href="mailto:suanss@suport.com">suanss@suport.com</a>, we only use the email address and details you voluntarily include to reply to your request.</p>
@@ -68,25 +69,26 @@
 
     <div class="zh">
       <h1>隐私政策</h1>
-      <div class="meta">生效日期：2026 年 4 月 · 应用包名：<code>com.dhs.tidyflip.app</code></div>
+      <div class="meta">生效日期：2026 年 4 月（更新于 2026 年 12 月） · 应用包名：<code>com.dhs.tidyflip.app</code></div>
 
       <p><strong>TidyFlip：Memories &amp; clean</strong>（下称“本应用”或“我们”）始终坚持一条核心隐私准则：<strong>您的个人照片与视频永远属于您本人，仅保存在您的设备本地</strong>。</p>
 
       <h2>1. 100% 本地处理（绝不上传云端）</h2>
       <p>包含年度翻页书生成、日历空白格补录照片、相册清理筛选、视频预览与回忆手帐视频导出在内的全部核心功能，均在您的手机本地完成。我们不会将您的照片、视频、人脸特征或拍摄地点（EXIF）信息上传至任何远程服务器或第三方平台。</p>
 
-      <h2>2. 权限使用说明</h2>
+      <h2>2. 权限使用与数据收集说明</h2>
       <ul>
-        <li><strong>相册读取权限（<code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code> / <code>READ_MEDIA_VISUAL_USER_SELECTED</code>）</strong>：仅用于在应用内生成年度翻页回忆书及开展滑动整理。清理删除照片时，必须通过 Android 系统原生的回收站确认弹窗（<code>MediaStore.createTrashRequest</code>）执行，不会在后台静默删除您的文件。</li>
+        <li><strong>相册读取权限（<code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code> / <code>READ_MEDIA_VISUAL_USER_SELECTED</code>）</strong>：仅用于在应用内生成年度翻页回忆书及开展滑动整理。清理删除照片时，必须通过 Android 系统原生的回收站确认弹窗（<code>MediaStore.createTrashRequest</code>）执行，我们不会收集或上传您的任何媒体文件。</li>
+        <li><strong>广告标识符权限（<code>com.google.android.gms.permission.AD_ID</code>）</strong>：本应用声明包含广告服务。当免费版本启用广告功能时，本应用及合法合规的第三方广告 SDK（如 Google AdMob）可能会收集或使用您设备可重置的<strong>广告 ID（设备或其他 ID）</strong>、基于网络的粗略地区信息及广告展示/点击诊断数据，仅用于广告投放、频次控制、归因统计与反作弊。您的任何照片、视频及翻页相册内容<strong>绝不会</strong>被用于广告定向或分享给广告商。您可随时在 Android「系统设置 → 隐私/Google → 广告」中重置或停用个性化广告。</li>
         <li><strong>通知权限（<code>POST_NOTIFICATIONS</code>，可选）</strong>：仅当您主动开启「晚上清理提醒」后，通过本地 <code>AlarmManager</code> 发送温和提醒，不收集或绑定推送设备标识符。</li>
-        <li><strong>Google Play 应用内购买权限（<code>com.android.vending.BILLING</code>）与网络权限（<code>INTERNET</code>）</strong>：仅用于连接 Google Play 官方结算系统完成订阅/买断购买与恢复，以及在本应用内浏览官网与隐私协议页面。</li>
+        <li><strong>Google Play 应用内购买权限（<code>com.android.vending.BILLING</code>）与网络权限（<code>INTERNET</code>）</strong>：仅用于连接 Google Play 官方结算系统完成订阅/买断购买与恢复、展示广告服务以及浏览官网与隐私协议页面。</li>
       </ul>
 
       <h2>3. 本地偏好设置</h2>
       <p>主题色、字体样式、自定义封面、导入日历日的照片副本与清理进度均保存在应用私有目录及 <code>SharedPreferences</code> 中。卸载应用即可一并清除所有应用私有记录。</p>
 
       <h2>4. Google Play 内购说明</h2>
-      <p>本应用提供 Google Play 订阅（<code>tidyflip_pro</code>）及终身买断（<code>tidyflip_lifetime</code>）。所有付款环节均由 Google Play 商店安全完成，我们不会获取或存储您的银行卡信息。</p>
+      <p>本应用提供 Google Play 订阅（<code>tidyflip_pro</code>）及终身买断（<code>tidyflip_lifetime</code>、<code>tidyflip_lifetime_discount</code>）。所有付款环节均由 Google Play 商店安全完成，我们不会获取或存储您的银行卡信息。</p>
 
       <h2>5. 意见反馈与联系我们</h2>
       <p>当您通过邮件向 <a href="mailto:suanss@suport.com">suanss@suport.com</a> 提交低星改进建议或问题咨询时，我们仅使用您主动发送的内容来协助排查问题或回复您。</p>
