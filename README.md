@@ -6,7 +6,7 @@ Official landing page, Privacy Policy, and Terms of Use for **TidyFlip：Memorie
 - **Privacy Policy**: https://tidyflip.suanss.com/privacy.html
 - **Terms of Use**: https://tidyflip.suanss.com/terms.html
 - **Account & Local Data Deletion**: https://tidyflip.suanss.com/delete-account.html
-- **Support**: suanss@suport.com
+- **Support**: support@suanss.com
 
 ## Cloudflare Deployment
 
