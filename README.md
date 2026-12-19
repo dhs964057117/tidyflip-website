@@ -8,9 +8,10 @@ Official landing page, Privacy Policy, and Terms of Use for **TidyFlip：Memorie
 - **Account & Local Data Deletion**: https://tidyflip.suanss.com/delete-account.html
 - **Support**: support@suanss.com
 
-## Cloudflare Deployment
+## Cloudflare Pages Deployment
 
 Static assets live under `./public` (zero build step required):
-- **Cloudflare Pages Build command**: *(empty)*
+- **Production branch**: `master`
+- **Build command**: *(empty)*
 - **Build output directory**: `public`
-- **Workers Builds / Wrangler command**: `npx wrangler deploy` (configured via `wrangler.jsonc`)
+- **Manual CLI deploy**: `npx wrangler pages deploy public --project-name tidyflip`
