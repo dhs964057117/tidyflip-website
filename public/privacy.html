@@ -4,7 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — TidyFlip：Memories &amp; clean</title>
-  <link rel="icon" type="image/png" href="assets/icon_512.png" />
+  <meta name="description" content="How TidyFlip handles photos, videos, local preferences, Android AD_ID permissions, Google Play Billing, and consented Firebase diagnostics strictly on-device." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://tidyflip.suanss.com/privacy" />
+  <link rel="icon" type="image/png" href="/assets/icon_512.png" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "TidyFlip", "item": "https://tidyflip.suanss.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://tidyflip.suanss.com/privacy" }
+  ]
+}</script>
   <style>
     :root { --bg: #FAF7F2; --card: #FFFFFF; --ink: #16161B; --muted: #5A5A66; --border: rgba(22,22,27,0.1); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -31,14 +42,15 @@
   <div class="wrap">
     <div class="top">
       <a class="brand" href="/">
-        <img src="assets/icon_512.png" alt="TidyFlip" />
+        <img src="/assets/icon_512.png" alt="TidyFlip" />
         <span>TidyFlip：Memories &amp; clean</span>
       </a>
       <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
     </div>
 
+    <h1><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></h1>
+
     <div class="en">
-      <h1>Privacy Policy</h1>
       <div class="meta">Effective Date: April 2026 (Updated December 2026) · Package ID: <code>com.dhs.tidyflip.app</code></div>
 
       <p>TidyFlip ("we", "our", or "us") is built around a strict privacy principle: <strong>your personal photos and videos belong exclusively to you and stay on your device</strong>.</p>
@@ -64,7 +76,7 @@
       </ul>
 
       <h2>4. Local Storage &amp; Settings</h2>
-      <p>Your preferences (theme color, font choice, cover selections, imported day photos copied into app-private storage, cleaned-month history, optional local profile name/email, and rating prompt cooldown state) are stored privately on your device inside Android <code>SharedPreferences</code> and app-private files with <strong>zero cloud server storage</strong>. Uninstalling TidyFlip or signing out removes this data; see our <a href="delete-account.html">Account &amp; Local Data Deletion Guide</a>.</p>
+      <p>Your preferences (theme color, font choice, cover selections, imported day photos copied into app-private storage, cleaned-month history, optional local profile name/email, and rating prompt cooldown state) are stored privately on your device inside Android <code>SharedPreferences</code> and app-private files with <strong>zero cloud server storage</strong>. Uninstalling TidyFlip or signing out removes this data; see our <a href="/delete-account">Account &amp; Local Data Deletion Guide</a>.</p>
 
       <h2>5. In-App Purchases</h2>
       <p>Optional Pro subscriptions (monthly <code>premium_monthly_3.99</code> and annual <code>annual_subscription</code>) and one-time lifetime unlock (<code>one_time_purchase_subscription</code> / <code>one_time_purchase_discount</code>) are processed securely by Google Play. We never receive or store your payment card numbers or billing address.</p>
@@ -77,7 +89,6 @@
     </div>
 
     <div class="zh">
-      <h1>隐私政策</h1>
       <div class="meta">生效日期：2026 年 4 月（更新于 2026 年 12 月） · 应用包名：<code>com.dhs.tidyflip.app</code></div>
 
       <p><strong>TidyFlip：Memories &amp; clean</strong>（下称“本应用”或“我们”）始终坚持一条核心隐私准则：<strong>您的个人照片与视频永远属于您本人，仅保存在您的设备本地</strong>。</p>
@@ -103,7 +114,7 @@
       </ul>
 
       <h2>4. 本地偏好设置</h2>
-      <p>主题色、字体样式、自定义封面、可选填的本地昵称与邮箱、导入日历日的照片副本与清理进度均保存在应用私有目录及 <code>SharedPreferences</code> 中，<strong>不设任何云端服务器</strong>。卸载应用或退出登录即可清除相关本地记录，详见：<a href="delete-account.html">账号与本地数据删除说明</a>。</p>
+      <p>主题色、字体样式、自定义封面、可选填的本地昵称与邮箱、导入日历日的照片副本与清理进度均保存在应用私有目录及 <code>SharedPreferences</code> 中，<strong>不设任何云端服务器</strong>。卸载应用或退出登录即可清除相关本地记录，详见：<a href="/delete-account">账号与本地数据删除说明</a>。</p>
 
       <h2>5. Google Play 内购说明</h2>
       <p>本应用提供 Google Play 订阅（月度 <code>premium_monthly_3.99</code>、年度 <code>annual_subscription</code>）及终身买断（<code>one_time_purchase_subscription</code> / <code>one_time_purchase_discount</code>）。所有付款环节均由 Google Play 商店安全完成，我们不会获取或存储您的银行卡信息。</p>
@@ -114,6 +125,9 @@
       <h2>7. 联系邮箱</h2>
       <p>如对本隐私政策有任何疑问，请发送邮件至：<a href="mailto:support@suanss.com">support@suanss.com</a>。</p>
     </div>
+    <p style="margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-size:14px;">
+      <a href="/">Home</a> · <a href="/terms">Terms of Use</a> · <a href="/delete-account">Delete Data Guide</a> · <a href="https://suanss.com/">SuanSuan Tools</a>
+    </p>
   </div>
   <script>
     (function () {

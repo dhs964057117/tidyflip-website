@@ -4,11 +4,101 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TidyFlip：Memories &amp; clean — 3D Yearly FlipBooks &amp; Private Photo Cleanup</title>
-  <meta name="description" content="Turn yearly photos into tactile 3D FlipBooks and effortlessly swipe-clean clutter offline. Available for Android." />
-  <link rel="icon" type="image/png" href="assets/icon_512.png" />
-  <meta property="og:title" content="TidyFlip：Memories & clean" />
-  <meta property="og:description" content="3D Yearly FlipBooks, Date-Aware Swipe Cleanup & Video YearBooks — 100% On-Device Privacy." />
+  <meta name="description" content="Turn yearly photos into tactile 3D FlipBooks and swipe-clean clutter 100% offline on Android. Date-aware calendar cleanup, MP4 YearBook export, and native system trash safety." />
+  <meta name="keywords" content="TidyFlip, photo cleanup app, Android photo organizer, 3D FlipBook memories, swipe to delete photos, on-device photo cleaner, gallery cleanup" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://tidyflip.suanss.com/" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" type="image/png" href="/assets/icon_512.png" />
+  <link rel="apple-touch-icon" href="/assets/icon_512.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TidyFlip" />
+  <meta property="og:url" content="https://tidyflip.suanss.com/" />
+  <meta property="og:title" content="TidyFlip：Memories &amp; clean — 3D Yearly FlipBooks &amp; Private Photo Cleanup" />
+  <meta property="og:description" content="3D Yearly FlipBooks, Date-Aware Swipe Cleanup &amp; Video YearBooks — 100% On-Device Privacy for Android." />
   <meta property="og:image" content="https://tidyflip.suanss.com/assets/feature_graphic.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TidyFlip：Memories &amp; clean — 3D Yearly FlipBooks &amp; Private Photo Cleanup" />
+  <meta name="twitter:description" content="Spin through yearly 3D FlipBooks and swipe-clean photos offline with zero cloud uploads on Android." />
+  <meta name="twitter:image" content="https://tidyflip.suanss.com/assets/feature_graphic.png" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://suanss.com/#organization",
+      "name": "SuanSuan Tools",
+      "url": "https://suanss.com/",
+      "email": "support@suanss.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tidyflip.suanss.com/#website",
+      "name": "TidyFlip：Memories & clean",
+      "url": "https://tidyflip.suanss.com/",
+      "publisher": { "@id": "https://suanss.com/#organization" }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://tidyflip.suanss.com/#app",
+      "name": "TidyFlip：Memories & clean",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "Android 8.0 or later",
+      "url": "https://tidyflip.suanss.com/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.dhs.tidyflip.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.dhs.tidyflip.app",
+      "sameAs": ["https://play.google.com/store/apps/details?id=com.dhs.tidyflip.app"],
+      "image": "https://tidyflip.suanss.com/assets/icon_512.png",
+      "screenshot": "https://tidyflip.suanss.com/assets/feature_graphic.png",
+      "description": "Private Android photo organizer turning yearly camera rolls into 3D FlipBooks with date-aware swipe cleanup, MP4 YearBook export, and native system trash confirmation.",
+      "publisher": { "@id": "https://suanss.com/#organization" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://play.google.com/store/apps/details?id=com.dhs.tidyflip.app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tidyflip.suanss.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does TidyFlip upload my photos or videos to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never. All photo scanning, 3D FlipBook generation, swipe cleanup, video previews, and MP4 recap rendering execute 100% locally on your Android device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does TidyFlip protect me from accidental photo deletion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Swiping queues clutter inside Recently Deleted and supports shake-to-undo. Final removal uses Android's native system trash confirmation sheet (MediaStore.createTrashRequest) so system gallery items stay recoverable in system trash."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I do from the 12-month FlipBook calendar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap any date containing photos to jump directly into cleanup mode for that day, or tap an empty calendar slot to import missed photos directly into that date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I delete my TidyFlip local profile and data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TidyFlip has no cloud account database. You can sign out in Settings, clear app storage in Android settings, or uninstall the app to wipe all local app data immediately."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
   <style>
     :root {
       --cream: #FAF7F2;
@@ -123,13 +213,23 @@
     .privacy-box h2 { font-size: 26px; margin-bottom: 8px; }
     .privacy-box p { color: var(--muted); max-width: 560px; font-size: 15px; }
 
+    /* FAQ */
+    .faq-list { display: grid; gap: 14px; }
+    .faq-item {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 22px;
+    }
+    .faq-item summary { font-weight: 650; font-size: 16px; cursor: pointer; list-style: none; }
+    .faq-item p { color: var(--muted); font-size: 14.5px; margin-top: 10px; line-height: 1.65; }
+
     footer {
       border-top: 1px solid var(--border); padding: 40px 0 56px;
       font-size: 13px; color: var(--muted);
     }
     .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
-    .footer-links { display: flex; gap: 20px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px 20px; }
     .footer-links a:hover { color: var(--ink); text-decoration: underline; }
+    .footer-ecosystem { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
 
     [data-lang="zh"] .en { display: none; }
     [data-lang="en"] .zh { display: none; }
@@ -148,8 +248,9 @@
       </a>
       <nav class="nav-links">
         <a class="hide-sm" href="#features"><span class="en">Features</span><span class="zh">核心功能</span></a>
-        <a href="privacy.html"><span class="en">Privacy</span><span class="zh">隐私政策</span></a>
-        <a href="terms.html"><span class="en">Terms</span><span class="zh">用户协议</span></a>
+        <a class="hide-sm" href="#faq"><span class="en">FAQ</span><span class="zh">常见问题</span></a>
+        <a href="/privacy"><span class="en">Privacy</span><span class="zh">隐私政策</span></a>
+        <a href="/terms"><span class="en">Terms</span><span class="zh">用户协议</span></a>
         <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
       </nav>
     </div>
@@ -240,22 +341,56 @@
           </p>
         </div>
         <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <a class="btn-secondary" href="privacy.html"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
-          <a class="btn-secondary" href="terms.html"><span class="en">Terms of Use</span><span class="zh">用户协议</span></a>
+          <a class="btn-secondary" href="/privacy"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+          <a class="btn-secondary" href="/terms"><span class="en">Terms of Use</span><span class="zh">用户协议</span></a>
+          <a class="btn-secondary" href="/delete-account"><span class="en">Delete Data Guide</span><span class="zh">数据清除说明</span></a>
         </div>
+      </div>
+    </section>
+
+    <section id="faq" class="container section" style="padding-top: 12px;">
+      <h2 class="section-title"><span class="en">Frequently Asked Questions</span><span class="zh">常见问题</span></h2>
+      <p class="section-sub"><span class="en">Everything you should know about TidyFlip offline processing, Android trash safety, and data control.</span><span class="zh">关于 TidyFlip 本地私密处理、Android 系统回收站保护与数据控制的说明。</span></p>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary><span class="en">Does TidyFlip upload my photos or videos to any server?</span><span class="zh">TidyFlip 会把我的照片或视频上传到云端服务器吗？</span></summary>
+          <p><span class="en">Never. All photo scanning, 3D FlipBook generation, swipe cleanup, video previews, and MP4 recap rendering execute 100% locally on your Android device.</span><span class="zh">绝不会。所有相册扫描、3D 翻页书生成、滑动清理、视频预览以及 MP4 回忆视频渲染均 100% 在手机本地完成，从不上传个人影像或 EXIF 位置。</span></p>
+        </details>
+        <details class="faq-item">
+          <summary><span class="en">How does TidyFlip protect me from accidental photo deletion?</span><span class="zh">右滑清理废片会直接永久删除原图吗？</span></summary>
+          <p><span class="en">Swiping queues clutter inside Recently Deleted and supports shake-to-undo. Final removal uses Android's native system trash confirmation sheet (MediaStore.createTrashRequest) so system gallery items stay recoverable in system trash.</span><span class="zh">不会立即永久删除。右滑仅将待删照片暂存到最近删除队列，支持摇一摇撤销；最终确认会调用 Android 原生系统回收站弹窗，保障系统相册安全可恢复。</span></p>
+        </details>
+        <details class="faq-item">
+          <summary><span class="en">What can I do from the 12-month FlipBook calendar?</span><span class="zh">12 个月翻页书日历支持哪些交互？</span></summary>
+          <p><span class="en">Tap any date containing photos to jump directly into cleanup mode for that day, or tap an empty calendar slot to import missed photos directly into that date.</span><span class="zh">点击有照片的日期可直接进入当日整理清理；点击空白日期可从相册补录照片填充专属年度回忆。</span></p>
+        </details>
+        <details class="faq-item">
+          <summary><span class="en">How do I delete my TidyFlip local profile and data?</span><span class="zh">如何彻底删除 TidyFlip 本地账号与存储数据？</span></summary>
+          <p><span class="en">TidyFlip has no cloud account database. You can sign out in Settings, clear app storage in Android settings, or uninstall the app to wipe all local app data immediately.</span><span class="zh">TidyFlip 不设云端数据库。你可在应用设置中退出登录、在系统设置中清除应用存储，或卸载应用即可彻底移除全部本机私有数据。</span></p>
+        </details>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>© 2026 TidyFlip (`com.dhs.tidyflip.app`) · Support: <a href="mailto:support@suanss.com">support@suanss.com</a></div>
-      <div class="footer-links">
-        <a href="privacy.html"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
-        <a href="terms.html"><span class="en">Terms of Use</span><span class="zh">用户协议</span></a>
-        <a href="delete-account.html"><span class="en">Delete Account &amp; Data</span><span class="zh">账号与数据删除</span></a>
-        <a href="mailto:support@suanss.com">support@suanss.com</a>
+    <div class="container">
+      <div class="footer-inner">
+        <div>© 2026 TidyFlip (<code>com.dhs.tidyflip.app</code>) · Support: <a href="mailto:support@suanss.com">support@suanss.com</a></div>
+        <div class="footer-links">
+          <a href="/privacy"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+          <a href="/terms"><span class="en">Terms of Use</span><span class="zh">用户协议</span></a>
+          <a href="/delete-account"><span class="en">Delete Account &amp; Data</span><span class="zh">账号与数据删除</span></a>
+          <a href="mailto:support@suanss.com">support@suanss.com</a>
+        </div>
       </div>
+      <nav class="footer-links footer-ecosystem" aria-label="More from SuanSuan Tools">
+        <a href="https://suanss.com/">SuanSuan Home</a>
+        <a href="https://snapsaver.suanss.com/">SnapSaver</a>
+        <a href="https://xshare.suanss.com/">Xshare</a>
+        <a href="https://testflight.suanss.com/">TestFlight</a>
+        <a href="https://imagetools.suanss.com/">CutImage</a>
+        <a href="https://preview.suanss.com/">AppPreviewed</a>
+      </nav>
     </div>
   </footer>
 
