@@ -51,19 +51,28 @@
         <li><strong>Media Access (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>)</strong>: Used solely to display your on-device library in FlipBooks and let you review items during cleanup. Any file deletion runs strictly through Android's native system confirmation sheet (<code>MediaStore.createTrashRequest</code>). Media files are processed strictly on-device and never collected.</li>
         <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>)</strong>: TidyFlip declares ad support for non-Pro users. When ad modules are active, TidyFlip and its authorized advertising partners (such as Google AdMob) may collect or process your resettable <strong>Android Advertising ID (Device or other IDs)</strong>, basic IP-derived approximate region, and ad-interaction diagnostics solely for ad delivery, frequency capping, attribution, and fraud prevention. Your photos, videos, and FlipBook contents are <strong>never</strong> accessed by or shared with advertisers. You may reset or opt out of personalized advertising anytime in Android <strong>Settings → Privacy → Ads</strong>.</li>
         <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional)</strong>: Used only if you enable daily evening cleanup reminders; scheduled locally with <code>AlarmManager</code> without tracking device push tokens.</li>
-        <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>)</strong> &amp; <strong>Network Access (<code>INTERNET</code>)</strong>: Used exclusively to process Pro upgrades/restores through Google Play Store, load these legal/support web pages, and serve ads when enabled.</li>
+        <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>)</strong> &amp; <strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</strong>: Used exclusively to process Pro upgrades/restores through Google Play Store, load these legal/support web pages, serve ads when enabled, and transmit consented Firebase diagnostics.</li>
       </ul>
 
-      <h2>3. Local Storage &amp; Settings</h2>
+      <h2>3. Analytics, Crash Reporting &amp; Performance Monitoring (Google Firebase)</h2>
+      <p>Only after you agree to this Privacy Policy—and provided you keep <strong>Diagnostics &amp; Usage Analytics</strong> enabled in <strong>Settings</strong>—TidyFlip uses <strong>Google Firebase Analytics</strong>, <strong>Firebase Crashlytics</strong>, and <strong>Firebase Performance Monitoring</strong> (provided by Google LLC) to collect aggregated usage events (e.g., onboarding progress, cleanup sessions, export completion), device/app configuration metadata, crash stack traces, and performance metrics.</p>
+      <ul>
+        <li><strong>Zero Media Access:</strong> Firebase never receives your photos, videos, filenames, EXIF timestamps, location coordinates, or Google Account email/profile information.</li>
+        <li><strong>No Ad Personalization via Firebase:</strong> TidyFlip disables Advertising ID (<code>AD_ID</code>) collection in Firebase Analytics and denies <code>AD_STORAGE</code>, <code>AD_USER_DATA</code>, and <code>AD_PERSONALIZATION</code> signals under Google Consent Mode v2.</li>
+        <li><strong>Opt-Out &amp; Reset Anytime:</strong> You can disable <strong>Diagnostics &amp; Usage Analytics</strong> anytime in <strong>Settings → About → Diagnostics &amp; Usage Analytics</strong>, which immediately stops telemetry collection across all three Firebase SDKs and resets on-device analytics identifiers.</li>
+        <li>For more on how Google processes Firebase data, review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.</li>
+      </ul>
+
+      <h2>4. Local Storage &amp; Settings</h2>
       <p>Your preferences (theme color, font choice, cover selections, imported day photos copied into app-private storage, cleaned-month history, optional local profile name/email, and rating prompt cooldown state) are stored privately on your device inside Android <code>SharedPreferences</code> and app-private files with <strong>zero cloud server storage</strong>. Uninstalling TidyFlip or signing out removes this data; see our <a href="delete-account.html">Account &amp; Local Data Deletion Guide</a>.</p>
 
-      <h2>4. In-App Purchases</h2>
-      <p>Optional Pro subscriptions (monthly <code>premium_monthly_3.99</code> and annual <code>annual_subscription</code>) and one-time lifetime unlock (<code>one_time_purchase_subscription</code>) are processed securely by Google Play. We never receive or store your payment card numbers or billing address.</p>
+      <h2>5. In-App Purchases</h2>
+      <p>Optional Pro subscriptions (monthly <code>premium_monthly_3.99</code> and annual <code>annual_subscription</code>) and one-time lifetime unlock (<code>one_time_purchase_subscription</code> / <code>one_time_purchase_discount</code>) are processed securely by Google Play. We never receive or store your payment card numbers or billing address.</p>
 
-      <h2>5. Feedback &amp; Support Emails</h2>
+      <h2>6. Feedback &amp; Support Emails</h2>
       <p>If you choose to email feedback or support questions to <a href="mailto:support@suanss.com">support@suanss.com</a>, we only use the email address and details you voluntarily include to reply to your request.</p>
 
-      <h2>6. Children's Privacy &amp; Contact</h2>
+      <h2>7. Children's Privacy &amp; Contact</h2>
       <p>TidyFlip does not knowingly collect personal information from children. For any privacy questions, contact <a href="mailto:support@suanss.com">support@suanss.com</a>.</p>
     </div>
 
@@ -81,19 +90,28 @@
         <li><strong>相册读取权限（<code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code> / <code>READ_MEDIA_VISUAL_USER_SELECTED</code>）</strong>：仅用于在应用内生成年度翻页回忆书及开展滑动整理。清理删除照片时，必须通过 Android 系统原生的回收站确认弹窗（<code>MediaStore.createTrashRequest</code>）执行，我们不会收集或上传您的任何媒体文件。</li>
         <li><strong>广告标识符权限（<code>com.google.android.gms.permission.AD_ID</code>）</strong>：本应用声明包含广告服务。当免费版本启用广告功能时，本应用及合法合规的第三方广告 SDK（如 Google AdMob）可能会收集或使用您设备可重置的<strong>广告 ID（设备或其他 ID）</strong>、基于网络的粗略地区信息及广告展示/点击诊断数据，仅用于广告投放、频次控制、归因统计与反作弊。您的任何照片、视频及翻页相册内容<strong>绝不会</strong>被用于广告定向或分享给广告商。您可随时在 Android「系统设置 → 隐私/Google → 广告」中重置或停用个性化广告。</li>
         <li><strong>通知权限（<code>POST_NOTIFICATIONS</code>，可选）</strong>：仅当您主动开启「晚上清理提醒」后，通过本地 <code>AlarmManager</code> 发送温和提醒，不收集或绑定推送设备标识符。</li>
-        <li><strong>Google Play 应用内购买权限（<code>com.android.vending.BILLING</code>）与网络权限（<code>INTERNET</code>）</strong>：仅用于连接 Google Play 官方结算系统完成订阅/买断购买与恢复、展示广告服务以及浏览官网与隐私协议页面。</li>
+        <li><strong>Google Play 应用内购买权限（<code>com.android.vending.BILLING</code>）与网络权限（<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>）</strong>：仅用于连接 Google Play 官方结算系统完成订阅/买断购买与恢复、展示广告服务、浏览官网与隐私协议页面及传输经同意的 Firebase 诊断数据。</li>
       </ul>
 
-      <h2>3. 本地偏好设置</h2>
+      <h2>3. 数据分析、崩溃诊断与性能监控（Google Firebase）</h2>
+      <p>仅在您阅读并点击同意本《隐私政策》后，且在「设置」中开启<strong>诊断与分析统计</strong>期间，TidyFlip 会接入 Google LLC 提供的 <strong>Firebase Analytics（行为分析）</strong>、<strong>Firebase Crashlytics（崩溃监控）</strong> 与 <strong>Firebase Performance Monitoring（性能监控）</strong>，用于统计匿名功能交互事件（如引导完成、相册清理与回忆书导出结果）、应用版本与设备系统状态、非个人身份的崩溃堆栈及耗时性能指标。</p>
+      <ul>
+        <li><strong>绝不上传个人媒体：</strong>任何照片、视频、文件名、拍摄时间、EXIF 地理位置信息或账号邮箱均不会上传至 Firebase 或任何服务器，所有图片识别与聚类均在设备本地完成。</li>
+        <li><strong>无个性化广告追踪：</strong>我们在应用内默认关闭 Firebase 广告标识符（<code>AD_ID</code>）采集，并将广告存储与个性化信号设为拒绝（Google Consent Mode v2）。</li>
+        <li><strong>随时关闭与重置：</strong>您可随时在应用内 <strong>设置 → 关于我们 → 诊断与分析统计</strong> 一键关闭该开关；关闭后将立即停止三项 SDK 的一切数据上报并重置本地分析标识符。</li>
+        <li>第三方隐私说明请参阅 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私权政策</a> 与 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 隐私与安全说明</a>。</li>
+      </ul>
+
+      <h2>4. 本地偏好设置</h2>
       <p>主题色、字体样式、自定义封面、可选填的本地昵称与邮箱、导入日历日的照片副本与清理进度均保存在应用私有目录及 <code>SharedPreferences</code> 中，<strong>不设任何云端服务器</strong>。卸载应用或退出登录即可清除相关本地记录，详见：<a href="delete-account.html">账号与本地数据删除说明</a>。</p>
 
-      <h2>4. Google Play 内购说明</h2>
-      <p>本应用提供 Google Play 订阅（月度 <code>premium_monthly_3.99</code>、年度 <code>annual_subscription</code>）及终身买断（<code>one_time_purchase_subscription</code>）。所有付款环节均由 Google Play 商店安全完成，我们不会获取或存储您的银行卡信息。</p>
+      <h2>5. Google Play 内购说明</h2>
+      <p>本应用提供 Google Play 订阅（月度 <code>premium_monthly_3.99</code>、年度 <code>annual_subscription</code>）及终身买断（<code>one_time_purchase_subscription</code> / <code>one_time_purchase_discount</code>）。所有付款环节均由 Google Play 商店安全完成，我们不会获取或存储您的银行卡信息。</p>
 
-      <h2>5. 意见反馈与联系我们</h2>
+      <h2>6. 意见反馈与联系我们</h2>
       <p>当您通过邮件向 <a href="mailto:support@suanss.com">support@suanss.com</a> 提交低星改进建议或问题咨询时，我们仅使用您主动发送的内容来协助排查问题或回复您。</p>
 
-      <h2>6. 联系邮箱</h2>
+      <h2>7. 联系邮箱</h2>
       <p>如对本隐私政策有任何疑问，请发送邮件至：<a href="mailto:support@suanss.com">support@suanss.com</a>。</p>
     </div>
   </div>
